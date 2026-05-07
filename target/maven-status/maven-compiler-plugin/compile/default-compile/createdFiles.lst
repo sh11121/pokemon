@@ -1,0 +1,9 @@
+com\poke\modelo\PokemonRef.class
+com\poke\modelo\PokemonList.class
+com\poke\modelo\TypeInfo.class
+com\poke\modelo\TypeSlot.class
+com\poke\ui\PokeUI.class
+com\poke\PokeClient.class
+com\poke\modelo\Pokemon.class
+com\poke\main.class
+com\poke\servidor\PokeService.class
